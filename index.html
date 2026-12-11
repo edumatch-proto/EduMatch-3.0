@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#f6e4da">
+    <title>EduMatch | College & Scholarship Recommendation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%23e4521f'/%3E%3Ctext x='24' y='35' text-anchor='middle' font-size='28' font-weight='800' fill='white' font-family='Arial'%3EE%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css?v=12">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="gO" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb98a"/><stop offset=".45" stop-color="#ff7d3f"/><stop offset="1" stop-color="#e4521f"/></linearGradient>
+<linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7b0"/><stop offset=".5" stop-color="#ffb640"/><stop offset="1" stop-color="#f0801c"/></linearGradient>
+<linearGradient id="gG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".98"/><stop offset="1" stop-color="#ffd9c2" stop-opacity=".72"/></linearGradient>
+<linearGradient id="gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<symbol id="i-home" viewBox="0 0 48 48"><path d="M24 5 6 20v19a4 4 0 0 0 4 4h28a4 4 0 0 0 4-4V20z" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5" stroke-linejoin="round"/><rect x="18" y="24" width="12" height="19" rx="5" fill="url(#gO)"/><ellipse cx="22" cy="29" rx="2.4" ry="4" fill="url(#gS)"/></symbol>
+<symbol id="i-compass" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><path d="M33 15 27 27 15 33 21 21z" fill="url(#gO)" stroke="#fff" stroke-opacity=".5" stroke-linejoin="round"/><circle cx="24" cy="24" r="2.5" fill="#fff"/></symbol>
+<symbol id="i-user" viewBox="0 0 48 48"><path d="M7 43c0-9 7-15 17-15s17 6 17 15z" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><circle cx="24" cy="15" r="9" fill="url(#gO)"/><ellipse cx="21" cy="11.5" rx="3.4" ry="2.4" fill="url(#gS)"/></symbol>
+<symbol id="i-note" viewBox="0 0 48 48"><rect x="6" y="5" width="28" height="37" rx="7" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><rect x="12" y="14" width="16" height="3.5" rx="1.75" fill="url(#gA)"/><rect x="12" y="22" width="11" height="3.5" rx="1.75" fill="url(#gA)"/><g transform="rotate(38 35 30)"><rect x="31" y="14" width="8" height="24" rx="3" fill="url(#gO)"/><path d="M31 38h8l-4 7z" fill="#ffe7b0"/></g></symbol>
+<symbol id="i-books" viewBox="0 0 48 48"><rect x="5" y="8" width="11" height="34" rx="4" fill="url(#gO)"/><rect x="17" y="12" width="11" height="30" rx="4" fill="url(#gA)"/><g transform="rotate(10 35 42)"><rect x="30" y="10" width="10" height="32" rx="4" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/></g><ellipse cx="10.5" cy="16" rx="2" ry="5" fill="url(#gS)"/><ellipse cx="22.5" cy="19" rx="2" ry="4.5" fill="url(#gS)"/></symbol>
+<symbol id="i-info" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><circle cx="24" cy="15" r="3.4" fill="url(#gO)"/><rect x="21" y="21" width="6" height="15" rx="3" fill="url(#gO)"/></symbol>
+<symbol id="i-moon" viewBox="0 0 48 48"><circle cx="27" cy="22" r="15" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><path d="M30 5A19 19 0 1 0 43 35 15 15 0 0 1 30 5z" fill="url(#gO)"/><ellipse cx="17" cy="19" rx="2.6" ry="6" transform="rotate(25 17 19)" fill="url(#gS)"/></symbol>
+<symbol id="i-logout" viewBox="0 0 48 48"><rect x="5" y="6" width="22" height="36" rx="7" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><path d="M25 24h15m-7-8 8 8-8 8" fill="none" stroke="url(#gO)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-search" viewBox="0 0 48 48"><circle cx="21" cy="21" r="14" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><path d="M31.5 31.5 42 42" stroke="url(#gO)" stroke-width="6.5" stroke-linecap="round"/><ellipse cx="16" cy="15" rx="4" ry="2.4" transform="rotate(-35 16 15)" fill="url(#gS)"/></symbol>
+<symbol id="i-cap" viewBox="0 0 48 48"><path d="M11 24v10c0 4 6 8 13 8s13-4 13-8V24l-13 7z" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 6 2 18l22 12 22-12z" fill="url(#gA)"/><path d="M8 17.5 24 9" stroke="#fff" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/><path d="M43 20v14" stroke="#ff7d3f" stroke-width="3" stroke-linecap="round"/><circle cx="43" cy="37" r="3.4" fill="url(#gO)"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 48 48"><path d="M13 10H6c0 8 3 12 8 13M35 10h7c0 8-3 12-8 13" fill="none" stroke="#ffd2b3" stroke-width="3.2" stroke-linecap="round"/><path d="M13 5h22v13a11 11 0 0 1-22 0z" fill="url(#gA)"/><rect x="20" y="28" width="8" height="8" fill="url(#gO)"/><rect x="12" y="35" width="24" height="8" rx="4" fill="url(#gO)"/><ellipse cx="19" cy="12" rx="2.4" ry="5.5" fill="url(#gS)"/></symbol>
+<symbol id="i-chat" viewBox="0 0 48 48"><path d="M9 3h22a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H18l-6 6v-6H9a6 6 0 0 1-6-6V9a6 6 0 0 1 6-6z" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5" stroke-linejoin="round"/><path d="M20 19h20a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6h-2l-6 6v-6H20a6 6 0 0 1-6-6V25a6 6 0 0 1 6-6z" fill="url(#gO)"/><circle cx="23" cy="30" r="2.3" fill="#fff"/><circle cx="30" cy="30" r="2.3" fill="#fff"/><circle cx="37" cy="30" r="2.3" fill="#fff"/><ellipse cx="22" cy="23.5" rx="4" ry="1.8" fill="url(#gS)"/></symbol>
+<symbol id="i-heart" viewBox="0 0 48 48"><path d="M24 3a17 17 0 0 0-17 17c0 10 17 25 17 25s17-15 17-25A17 17 0 0 0 24 3z" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><path d="M24 31c-7-5-10-9-10-13a5.5 5.5 0 0 1 10-3 5.5 5.5 0 0 1 10 3c0 4-3 8-10 13z" fill="url(#gO)"/><ellipse cx="18.5" cy="16.5" rx="2.6" ry="1.6" fill="url(#gS)"/></symbol>
+<symbol id="i-star" viewBox="0 0 48 48"><path d="M24 4l6 12.5 13.5 1.8-9.9 9.4 2.5 13.4L24 34.6 11.9 41.1l2.5-13.4L4.5 18.3 18 16.5z" fill="url(#gA)" stroke="#fff" stroke-opacity=".6" stroke-linejoin="round"/><ellipse cx="19" cy="17" rx="2.6" ry="1.5" transform="rotate(-30 19 17)" fill="url(#gS)"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 48 48"><circle cx="24" cy="20" r="15" fill="url(#gG)" stroke="#fff" stroke-opacity=".9" stroke-width="1.5"/><path d="M17 38h14v2a4 4 0 0 1-4 4h-6a4 4 0 0 1-4-4z" fill="url(#gO)"/><path d="M19 22l5 5 5-5" fill="none" stroke="#ff7d3f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-bag" viewBox="0 0 48 48"><path d="M16 4h16l-3 9c7 5 12 12 12 20 0 6-5 11-12 11H19c-7 0-12-5-12-11 0-8 5-15 12-20z" fill="url(#gO)"/><rect x="15" y="10" width="18" height="5" rx="2.5" fill="url(#gG)"/><text x="24" y="37" text-anchor="middle" font-size="16" font-weight="800" fill="#fff" font-family="Arial,sans-serif">₱</text><ellipse cx="15" cy="27" rx="2.4" ry="6" transform="rotate(15 15 27)" fill="url(#gS)"/></symbol>
+</svg>
+
+
+<!-- ANIMATED BACKGROUND -->
+<div class="bg-anim" aria-hidden="true">
+    <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+    <div class="float-icons"><span style="--x:6%;--d:-0s;--t:22s"><svg class="gi" aria-hidden="true"><use href="#i-chat"/></svg></span><span style="--x:16%;--d:-5s;--t:26s"><svg class="gi" aria-hidden="true"><use href="#i-heart"/></svg></span><span style="--x:27%;--d:-11s;--t:20s"><svg class="gi" aria-hidden="true"><use href="#i-cap"/></svg></span><span style="--x:38%;--d:-3s;--t:24s"><svg class="gi" aria-hidden="true"><use href="#i-books"/></svg></span><span style="--x:49%;--d:-9s;--t:28s"><svg class="gi" aria-hidden="true"><use href="#i-star"/></svg></span><span style="--x:60%;--d:-14s;--t:21s"><svg class="gi" aria-hidden="true"><use href="#i-bulb"/></svg></span><span style="--x:71%;--d:-2s;--t:25s"><svg class="gi" aria-hidden="true"><use href="#i-note"/></svg></span><span style="--x:82%;--d:-7s;--t:23s"><svg class="gi" aria-hidden="true"><use href="#i-trophy"/></svg></span><span style="--x:91%;--d:-12s;--t:27s"><svg class="gi" aria-hidden="true"><use href="#i-compass"/></svg></span><span style="--x:11%;--d:-16s;--t:24s"><svg class="gi" aria-hidden="true"><use href="#i-star"/></svg></span></div>
+</div>
+
+<!-- INTRO SPLASH -->
+<div class="intro" id="intro" role="presentation">
+    <div class="intro-mark">E</div>
+    <div class="intro-title" aria-label="EduMatch"><span style="--i:0">E</span><span style="--i:1">d</span><span style="--i:2">u</span><span class="accent" style="--i:3">M</span><span class="accent" style="--i:4">a</span><span class="accent" style="--i:5">t</span><span class="accent" style="--i:6">c</span><span class="accent" style="--i:7">h</span></div>
+    <p class="intro-tag">Find the right path after senior high.</p>
+    <div class="intro-bar"><i></i></div>
+    <small class="intro-skip">Tap anywhere to skip</small>
+</div>
+
+
+<!-- NAVIGATION -->
+<header class="navbar" id="sidebar">
+    <div class="nav-container">
+        <div class="side-top">
+            <a href="#home" class="logo"><span class="logo-mark">E</span><span class="logo-text">Edu<span>Match</span></span></a>
+            <button type="button" class="collapse-btn" id="collapseBtn" aria-label="Collapse sidebar" aria-expanded="true">‹</button>
+        </div>
+        <label class="side-search"><span class="ni" aria-hidden="true"><svg class="gi" aria-hidden="true"><use href="#i-search"/></svg></span><input type="search" id="navSearch" placeholder="Search pages" aria-label="Search pages" autocomplete="off"></label>
+        <nav class="nav-links" id="navLinks">
+            <small class="nav-label">MAIN</small>
+            <a href="#home" data-tip="Home"><span class="ni"><svg class="gi" aria-hidden="true"><use href="#i-home"/></svg></span><span class="nl">Home</span></a>
+            <a href="#how-it-works" data-tip="How it works"><span class="ni"><svg class="gi" aria-hidden="true"><use href="#i-compass"/></svg></span><span class="nl">How it works</span></a>
+            <a href="#profile" data-tip="My Profile"><span class="ni"><svg class="gi" aria-hidden="true"><use href="#i-user"/></svg></span><span class="nl">My Profile</span><span class="nav-dot" id="navProfileDot" title="Your profile is not complete yet"></span></a>
+            <small class="nav-label">WORKSPACE</small>
+            <a href="#mock-exams" data-tip="Mock Exams"><span class="ni"><svg class="gi" aria-hidden="true"><use href="#i-note"/></svg></span><span class="nl">Mock Exams</span></a>
+            <a href="#reviewers" data-tip="Reviewers"><span class="ni"><svg class="gi" aria-hidden="true"><use href="#i-books"/></svg></span><span class="nl">Reviewers</span></a>
+            <a href="#about" data-tip="About"><span class="ni"><svg class="gi" aria-hidden="true"><use href="#i-info"/></svg></span><span class="nl">About</span></a>
+            <small class="nav-label">SYSTEM</small>
+            <div class="color-picker" id="colorPicker" role="group" aria-label="Color mode">
+                <span class="cp-title">COLOR MODE</span>
+                <div class="cp-swatches">
+                    <button type="button" class="cp-swatch cp-classic" data-accent="" title="Classic coral" aria-label="Classic coral" aria-pressed="true"></button>
+                    <button type="button" class="cp-swatch" data-accent="red" style="--sw:#d62839" title="Red" aria-label="Red" aria-pressed="false"></button>
+                    <button type="button" class="cp-swatch" data-accent="orange" style="--sw:#e0560c" title="Orange" aria-label="Orange" aria-pressed="false"></button>
+                    <button type="button" class="cp-swatch" data-accent="yellow" style="--sw:#e0aa00" title="Yellow" aria-label="Yellow" aria-pressed="false"></button>
+                    <button type="button" class="cp-swatch" data-accent="green" style="--sw:#238a47" title="Green" aria-label="Green" aria-pressed="false"></button>
+                    <button type="button" class="cp-swatch" data-accent="blue" style="--sw:#1c75d0" title="Blue" aria-label="Blue" aria-pressed="false"></button>
+                    <button type="button" class="cp-swatch" data-accent="indigo" style="--sw:#4056e0" title="Indigo" aria-label="Indigo" aria-pressed="false"></button>
+                    <button type="button" class="cp-swatch" data-accent="violet" style="--sw:#7a3fe0" title="Violet" aria-label="Violet" aria-pressed="false"></button>
+                </div>
+            </div>
+            <button type="button" class="theme-toggle" id="themeToggle" data-tip="Night mode" aria-label="Switch between light and dark theme"><span class="ni"><svg class="gi" aria-hidden="true"><use href="#i-moon"/></svg></span><span class="nl">Night mode</span><span class="switch" aria-hidden="true"></span></button>
+            <button type="button" class="auth-link" id="authButton" data-tip="Log out"><span class="ni"><svg class="gi" aria-hidden="true"><use href="#i-logout"/></svg></span><span class="nl">Log out</span></button>
+        </nav>
+        <div class="side-user">
+            <span class="avatar" id="sideAvatar">?</span>
+            <div class="su-text"><strong id="sideName">Guest</strong><small>Grade 12 student</small></div>
+        </div>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="dash fm-dash" id="home">
+    <div class="fm-grid">
+        <div class="fm-col">
+        <div class="fm-intro">
+            <p class="dash-sub">Find the right college and scholarship after senior high.</p>
+            <div class="dash-actions">
+                <a href="#how-it-works" class="pill-light">How it works</a>
+                <a href="#profile" class="pill-dark">Start my recommendation →</a>
+            </div>
+        </div>
+        <div class="fm-top">
+            <div class="fm-greet">
+                <span class="fm-avatar" id="fmAvatar">?</span>
+                <div class="fm-greet-text"><small>Welcome back</small><h1 id="greeting">Good day</h1></div>
+                <a href="#how-it-works" class="fm-bell" aria-label="How it works"><svg class="gi" aria-hidden="true"><use href="#i-bulb"/></svg><i></i></a>
+            </div>
+            <div class="fm-hero-body">
+                <div class="fm-hero-text">
+                    <span class="chip">● Grade 12 · Notre Dame of Parang, Inc.</span>
+                    <h2 class="fm-headline">Your next step starts with <em>one</em> profile.</h2>
+                    <p>Answer a few questions and EduMatch ranks the colleges and scholarships that fit you best.</p>
+                    <svg class="gi hero-deco d1" aria-hidden="true"><use href="#i-cap"/></svg><svg class="gi hero-deco d2" aria-hidden="true"><use href="#i-heart"/></svg>
+                </div>
+            <div class="fm-balance">
+                <div class="fm-bal-row">
+                    <div>
+                        <small class="fm-label">Profile completion</small>
+                        <div class="fm-big"><strong id="ringPct">0%</strong><span>profile done</span></div>
+                    </div>
+                    <div class="fm-ring" role="img" aria-label="Profile completion">
+                        <svg viewBox="0 0 120 120"><circle class="fm-ring-bg" cx="60" cy="60" r="52"/><circle class="fm-ring-fill" id="ringFill" cx="60" cy="60" r="52" transform="rotate(-90 60 60)"/></svg>
+                        <svg class="gi fm-ring-icon" aria-hidden="true"><use href="#i-cap"/></svg>
+                    </div>
+                </div>
+                <div class="fm-strip">
+                    <div><strong id="statSchools">–</strong><small>Schools</small></div>
+                    <div><strong id="statScholarships">–</strong><small>Scholarships</small></div>
+                    <div><strong id="statProvinces">–</strong><small>Provinces</small></div>
+                    <a href="#profile" class="fm-copy">Build profile</a>
+                </div>
+            </div>
+            </div>
+        </div>
+
+            <nav class="fm-actions" aria-label="Quick actions">
+                <a href="#profile"><span><svg class="gi" aria-hidden="true"><use href="#i-user"/></svg></span>Profile</a>
+                <a href="#mock-exams"><span><svg class="gi" aria-hidden="true"><use href="#i-note"/></svg></span>Mock Exams</a>
+                <a href="#reviewers"><span><svg class="gi" aria-hidden="true"><use href="#i-books"/></svg></span>Reviewers</a>
+                <a href="#about"><span><svg class="gi" aria-hidden="true"><use href="#i-info"/></svg></span>About</a>
+            </nav>
+        </div>
+
+        <div class="fm-side">
+            <aside class="today-card fm-today">
+            <div class="today-head"><span class="today-num" id="todayNum">09</span><div><strong id="todayDay"></strong><small id="todayMonth"></small></div></div>
+            <div class="week" id="weekStrip"></div>
+            <div class="today-note"><strong>Next step</strong><small>Complete your profile to unlock your matches.</small></div>
+            <div class="today-note"><strong>Tip</strong><small>Always confirm deadlines on each official page.</small></div>
+        </aside>
+                <div class="fm-promo">
+                    <div>
+                        <h2>Find your match.<br>Get ranked colleges &amp; scholarships.</h2>
+                        <p>Colleges and scholarships ranked to fit your profile and strand.</p>
+                        <a href="#profile" class="fm-promo-btn">Start now</a>
+                    </div>
+                    <svg class="gi fm-promo-art" aria-hidden="true"><use href="#i-cap"/></svg>
+                </div>
+        </div>
+
+        <div class="fm-progress">
+            <div class="fm-section-head"><h3>Your progress</h3><a href="#how-it-works">How it works</a></div>
+            <div class="fm-list">
+                <a href="#profile" class="fm-row"><span class="fm-ico"><svg class="gi" aria-hidden="true"><use href="#i-cap"/></svg></span><div><strong>Courses supported</strong><small>Matched to your SHS strand</small></div><svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,24 15,20 30,22 45,14 60,16 75,8 100,4"/></svg><b id="statCourses">–</b></a>
+                <a href="#mock-exams" class="fm-row"><span class="fm-ico"><svg class="gi" aria-hidden="true"><use href="#i-trophy"/></svg></span><div><strong>Best full mock exam</strong><small>Your highest score so far</small></div><svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,26 20,22 35,24 55,12 75,14 100,6"/></svg><b id="statBest">–</b></a>
+                <a href="#mock-exams" class="fm-row"><span class="fm-ico"><svg class="gi" aria-hidden="true"><use href="#i-chat"/></svg></span><div><strong>Practice questions</strong><small>Ready in the question bank</small></div><svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,20 18,24 38,14 58,18 78,8 100,10"/></svg><b id="statQuestions">–</b></a>
+                <a href="#reviewers" class="fm-row"><span class="fm-ico"><svg class="gi" aria-hidden="true"><use href="#i-books"/></svg></span><div><strong>Reviewer notes</strong><small>Quick study cards</small></div><svg class="spark" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,22 22,18 40,20 60,10 80,12 100,4"/></svg><b id="statTopics">–</b></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section light-section" id="how-it-works">
+    <div class="section-heading">
+        <div class="eyebrow">HOW IT WORKS</div>
+        <h2>Three simple steps to get started.</h2>
+        <p>Provide your information and preferences, then let EduMatch organize suitable options for you.</p>
+    </div>
+    <div class="steps">
+        <div class="step-card">
+            <div class="step-number">01</div>
+            <h3>Create your profile</h3>
+            <p>Enter your basic academic information and preferred course.</p>
+        </div>
+        <div class="step-card">
+            <div class="step-number">02</div>
+            <h3>Set your preferences</h3>
+            <p>Choose your interests, location, and preferred institution type.</p>
+        </div>
+        <div class="step-card">
+            <div class="step-number">03</div>
+            <h3>Get your matches</h3>
+            <p>Receive recommended colleges, programs, and scholarship opportunities.</p>
+        </div>
+    </div>
+</section>
+
+<!-- STUDENT PROFILE -->
+<section class="section profile-section" id="profile">
+    <div class="section-heading">
+        <div class="eyebrow">STUDENT PROFILE</div>
+        <h2>Tell us about yourself.</h2>
+        <p>Your answers will be used to generate personalized college and scholarship recommendations.</p>
+    </div>
+
+    <form id="recommendationForm" class="profile-form">
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="gradeLevel">Grade Level</label>
+                <select id="gradeLevel" required>
+                    <option value="Grade 12">Grade 12</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="strand">SHS Strand</label>
+                <select id="strand" required>
+                    <option value="">Select your strand</option>
+                    <option value="STEM">STEM</option>
+                    <option value="HUMSS">HUMSS</option>
+                    <option value="ABM">ABM</option>
+                    <option value="TVL">TVL</option>
+                    <option value="GAS">GAS</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="gwa">General Average</label>
+                <input type="number" id="gwa" min="75" max="100" step="0.01" placeholder="e.g. 90" required>
+            </div>
+
+                      <div class="form-group full-width">
+                <label for="course">Preferred College Course</label>
+                <select id="course" required>
+                    <option value="">Select your preferred course</option>
+                    <option value="BS Nursing">BS Nursing</option>
+                    <option value="BS Information Technology">BS Information Technology</option>
+                    <option value="BS Computer Science">BS Computer Science</option>
+                    <option value="BS Accountancy">BS Accountancy</option>
+                    <option value="BS Education">BS Education</option>
+                    <option value="BS Psychology">BS Psychology</option>
+                    <option value="BS Civil Engineering">BS Civil Engineering</option>
+                    <option value="BS Business Administration">BS Business Administration</option>
+                    <option value="BS Criminology">BS Criminology</option>
+                    <option value="BS Agriculture">BS Agriculture</option>
+                    <option value="BS Social Work">BS Social Work</option>
+                    <option value="Other">Other (not listed above)</option>
+                </select>
+            </div>
+
+            <div class="form-group full-width hidden" id="otherCourseGroup">
+                <label for="otherCourseText">What course are you interested in?</label>
+                <input type="text" id="otherCourseText" placeholder="e.g. BS Marine Biology">
+            </div>
+
+            <div class="form-group">
+                <label for="interest">Main Interest</label>
+                <select id="interest" required>
+                    <option value="">Select your interest</option>
+                    <option value="Health">Health</option>
+                    <option value="Technology">Technology</option>
+                    <option value="Business">Business</option>
+                    <option value="Education">Education</option>
+                    <option value="Science">Science</option>
+                    <option value="Engineering">Engineering</option>
+                    <option value="Social Sciences">Social Sciences</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="province">Preferred Province</label>
+                <select id="province" required>
+                    <option value="">Select your location</option>
+                    <option value="Maguindanao del Norte">Maguindanao del Norte</option>
+                    <option value="Maguindanao del Sur">Maguindanao del Sur</option>
+                    <option value="Lanao del Sur">Lanao del Sur</option>
+                    <option value="Basilan">Basilan</option>
+                    <option value="Sulu">Sulu</option>
+                    <option value="Tawi-Tawi">Tawi-Tawi</option>
+                    <option value="Cotabato City">Cotabato City</option>
+                    <option value="Special Geographic Area">Special Geographic Area (63 Barangays)</option>
+                    <option value="Any BARMM Province">Any BARMM Province</option>
+                </select>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="institutionType">Preferred Institution Type</label>
+                <select id="institutionType" required>
+                    <option value="Any">No preference</option>
+                    <option value="Public">Public / State University</option>
+                    <option value="Private">Private College / University</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="primary-button submit-button">Get My Recommendations</button>
+            <p class="form-note">Your information is used only to generate recommendations.</p>
+        </div>
+    </form>
+</section>
+
+<!-- RESULTS -->
+<section class="section results-section hidden" id="results">
+    <div class="section-heading">
+        <div class="eyebrow">YOUR RESULTS</div>
+        <h2>Your personalized recommendations.</h2>
+        <p id="resultIntro">Here are options that may match your profile and preferences.</p>
+    </div>
+
+    <div class="profile-summary" id="profileSummary">
+        <div class="summary-item"><small>Name</small><strong id="summaryName">—</strong></div>
+        <div class="summary-item"><small>Strand</small><strong id="summaryStrand">—</strong></div>
+        <div class="summary-item"><small>GWA</small><strong id="summaryGwa">—</strong></div>
+        <div class="summary-item"><small>Course</small><strong id="summaryCourse">—</strong></div>
+        <div class="summary-item"><small>Province</small><strong id="summaryProvince">—</strong></div>
+    </div>
+
+    <div class="filter-bar no-print">
+        <label>Province
+            <select id="filterProvince"><option value="">All provinces</option></select>
+        </label>
+        <label>Institution
+            <select id="filterType"><option value="">All types</option><option value="Public">Public</option><option value="Private">Private</option></select>
+        </label>
+        <button type="button" class="secondary-button" id="printButton">Save or Print My Results</button>
+    </div>
+
+    <div id="colleges">
+        <div class="results-heading">
+            <div><div class="eyebrow">COLLEGES</div><h2>Recommended Schools</h2></div>
+            <span class="results-count" id="schoolCount"></span>
+        </div>
+        <div class="results-grid" id="schoolResults"></div>
+    </div>
+
+    <div id="scholarships" class="scholarship-section">
+        <div class="results-heading">
+            <div><div class="eyebrow">FINANCIAL AID</div><h2>Scholarship Opportunities</h2></div>
+            <span class="results-count" id="scholarshipCount"></span>
+        </div>
+        <div class="results-grid" id="scholarshipResults"></div>
+    </div>
+
+    <div class="edit-profile">
+        <button type="button" class="secondary-button" id="editProfileButton">Edit My Profile</button>
+    </div>
+</section>
+
+<section class="section" id="mock-exams">
+    <div class="section-heading">
+        <div class="eyebrow">MOCK EXAMS</div>
+        <h2>Practice before your entrance exam.</h2>
+        <p>Timed practice tests with questions from the SASE and SHSEE learning materials. Take a full exam or practice one subject.</p>
+    </div>
+    <div id="mockApp"></div>
+</section>
+
+<section class="section" id="reviewers">
+    <div class="section-heading">
+        <div class="eyebrow">REVIEWERS</div>
+        <h2>Quick study reviewers.</h2>
+        <p>Notes for English, Mathematics, Science and Aptitude, taken from the SASE and SHSEE learning materials.</p>
+    </div>
+    <div id="revApp"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+    <div class="about-container">
+        <div>
+            <div class="eyebrow">ABOUT EDUMATCH</div>
+            <h2>Helping students make informed decisions.</h2>
+        </div>
+        <div class="about-text">
+            <p>EduMatch is a web-based college and scholarship recommendation system developed for Grade 12 students of Notre Dame of Parang, Inc.</p>
+            <p>The system helps students explore college programs, schools, admission information, and scholarship opportunities that may match their preferences.</p>
+            <p>EduMatch is intended as a decision-support tool. Recommendations do not guarantee admission, scholarship approval, or acceptance by any institution.</p>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <div>
+            <div class="logo footer-logo">Edu<span>Match</span></div>
+            <p>College and scholarship recommendation system for Grade 12 students.</p>
+        </div>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#mock-exams">Mock Exams</a>
+            <a href="#reviewers">Reviewers</a>
+            <a href="#about">About</a>
+            <a href="#" data-open-terms>Terms</a>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 EduMatch. Notre Dame of Parang, Inc. · <a href="#" data-open-terms>Terms and Conditions</a></p></div>
+</footer>
+
+<!-- SCHOOL DETAILS MODAL -->
+<div class="modal hidden" id="schoolModal">
+    <div class="modal-overlay" id="schoolOverlay"></div>
+    <div class="modal-content">
+        <button class="modal-close" id="closeSchoolModal">×</button>
+        <div id="schoolModalContent"></div>
+    </div>
+</div>
+
+<!-- SCHOLARSHIP DETAILS MODAL -->
+<div class="modal hidden" id="scholarshipModal">
+    <div class="modal-overlay" id="scholarshipOverlay"></div>
+    <div class="modal-content">
+        <button class="modal-close" id="closeScholarshipModal">×</button>
+        <div id="scholarshipModalContent"></div>
+    </div>
+</div>
+
+<!-- LOGIN / SIGN UP (required to enter the site) -->
+<div class="auth-screen hidden" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="auth-daylight" aria-hidden="true"></div>
+    <div class="auth-scene">
+        <div class="auth-scene-glow"></div>
+        <div class="auth-sparkles"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="auth-float auth-float-cap">✦</div>
+        <div class="auth-float auth-float-book">⌁</div>
+        <div class="auth-lamp-wrap">
+            <button type="button" class="lamp-tap" id="lampTap" aria-label="Tap the study lamp to turn on the light and reveal the sign-in form" aria-expanded="false">
+            <svg class="study-lamp duck-led" viewBox="0 -50 420 480" role="img" aria-label="Cute graduate duck lamp with a cap, glasses and a book, tap to turn on">
+                <defs>
+                    <radialGradient id="duckBody" cx="42%" cy="28%" r="76%"><stop stop-color="#fffde8"/><stop offset=".58" stop-color="#fff0b9"/><stop offset="1" stop-color="#ffd77d"/></radialGradient>
+                    <linearGradient id="duckBeak" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#ffcf42"/><stop offset=".55" stop-color="#ff9d18"/><stop offset="1" stop-color="#e97813"/></linearGradient>
+                    <linearGradient id="duckFeet" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffc83f"/><stop offset="1" stop-color="#f28b16"/></linearGradient>
+                    <radialGradient id="duckBeam"><stop stop-color="#fff4b7" stop-opacity=".88"/><stop offset=".55" stop-color="#ffd77b" stop-opacity=".34"/><stop offset="1" stop-color="#ffb45c" stop-opacity="0"/></radialGradient>
+                                        <linearGradient id="duckCap" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5a4640"/><stop offset="1" stop-color="#2a1d19"/></linearGradient>
+                    <linearGradient id="duckGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe08a"/><stop offset=".55" stop-color="#f6b93b"/><stop offset="1" stop-color="#e08e1b"/></linearGradient>
+                    <linearGradient id="duckBook" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff8a6e"/><stop offset="1" stop-color="#d9482f"/></linearGradient>
+                    <filter id="duckSoftGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="17"/></filter>
+                    <filter id="duckShadow" x="-40%" y="-40%" width="180%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+                </defs>
+                <ellipse class="duck-light-pool" cx="210" cy="365" rx="185" ry="60" fill="url(#duckBeam)" filter="url(#duckSoftGlow)"/>
+                <ellipse cx="210" cy="382" rx="130" ry="20" fill="#6b351c" opacity=".18" filter="url(#duckShadow)"/>
+                <path class="lamp-beam" d="M75 205 Q210 130 345 205 L410 410 L10 410Z" fill="url(#duckBeam)"/>
+                <g class="duck-body-group">
+                    <path class="duck-shell" d="M91 265 Q72 210 93 143 Q118 61 211 54 Q306 54 335 139 Q360 210 339 291 Q318 354 215 359 Q112 358 91 265Z" fill="url(#duckBody)" stroke="#fff5d6" stroke-width="5"/>
+                    <ellipse cx="104" cy="211" rx="24" ry="36" fill="#fff0bd" opacity=".9"/>
+                    <ellipse cx="322" cy="211" rx="24" ry="36" fill="#ffe9ac" opacity=".9"/>
+                    <ellipse cx="154" cy="186" rx="14" ry="18" fill="#30251f"/><ellipse cx="265" cy="186" rx="14" ry="18" fill="#30251f"/>
+                    <ellipse cx="148" cy="179" rx="5" ry="6.5" fill="#fff"/><ellipse cx="259" cy="179" rx="5" ry="6.5" fill="#fff"/>
+                    <circle cx="160" cy="194" r="2.6" fill="#fff" opacity=".85"/><circle cx="271" cy="194" r="2.6" fill="#fff" opacity=".85"/>
+                    <g class="duck-glasses" fill="none" stroke-linecap="round">
+                        <circle cx="154" cy="186" r="33" fill="#fff" fill-opacity=".14"/><circle cx="265" cy="186" r="33" fill="#fff" fill-opacity=".14"/>
+                        <circle cx="154" cy="186" r="33" stroke="#8a4a22" stroke-width="6"/><circle cx="265" cy="186" r="33" stroke="#8a4a22" stroke-width="6"/>
+                        <path d="M186 181 Q210 168 232 181" stroke="#8a4a22" stroke-width="6"/>
+                        <path d="M122 180 L100 170 M297 180 L320 170" stroke="#8a4a22" stroke-width="5"/>
+                        <path d="M133 166 Q142 158 153 157 M244 166 Q253 158 264 157" stroke="#fff" stroke-width="4" opacity=".75"/>
+                    </g><ellipse cx="260" cy="177" rx="3.5" ry="5" fill="#fff" opacity=".9"/>
+                    <ellipse cx="210" cy="218" rx="35" ry="19" fill="url(#duckBeak)"/><path d="M177 213 Q210 235 243 213" fill="none" stroke="#f28b17" stroke-width="3" opacity=".55"/>
+                    <ellipse class="duck-cheek duck-cheek-left" cx="130" cy="230" rx="18" ry="10" fill="#ff8d80" opacity=".48"/><ellipse class="duck-cheek duck-cheek-right" cx="290" cy="230" rx="18" ry="10" fill="#ff8d80" opacity=".48"/>
+                    <g class="duck-book">
+                        <rect x="146" y="256" width="128" height="84" rx="9" fill="#a7311d" transform="rotate(-4 210 298)"/>
+                        <g transform="rotate(-4 210 298)">
+                            <rect x="150" y="252" width="120" height="82" rx="9" fill="url(#duckBook)"/>
+                            <rect x="150" y="252" width="14" height="82" rx="7" fill="#b9361f" opacity=".75"/>
+                            <rect x="156" y="331" width="110" height="7" rx="3.5" fill="#fff6dc"/>
+                            <rect x="184" y="268" width="62" height="32" rx="9" fill="url(#duckGold)"/>
+                            <path d="M215 292 C198 282 198 272 207 272 C211 272 214 275 215 278 C216 275 219 272 223 272 C232 272 232 282 215 292Z" fill="#fff6dc" transform="translate(0 -1) scale(1)"/>
+                            <rect x="186" y="310" width="58" height="5" rx="2.5" fill="#fff6dc" opacity=".85"/><rect x="196" y="320" width="38" height="5" rx="2.5" fill="#fff6dc" opacity=".6"/>
+                            <path d="M252 252 v22 l8 -6 l8 6 v-22Z" fill="#ffd45e"/>
+                        </g>
+                    </g>
+                    <path d="M150 300 Q118 296 112 322 Q124 344 156 330 Q166 312 150 300Z" fill="#ffe7a6" stroke="#fff4d0" stroke-width="4"/>
+                    <path d="M270 300 Q302 296 308 322 Q296 344 264 330 Q254 312 270 300Z" fill="#ffe7a6" stroke="#fff4d0" stroke-width="4"/>
+                    <path d="M126 318 q4 8 12 10 M294 318 q-4 8 -12 10" fill="none" stroke="#f3cf7d" stroke-width="3" stroke-linecap="round"/>
+                    
+                    <path d="M159 347 Q147 374 128 382 Q151 400 180 382 L191 356Z" fill="url(#duckFeet)"/><path d="M261 347 Q273 374 292 382 Q269 400 240 382 L229 356Z" fill="url(#duckFeet)"/>
+                    <ellipse class="duck-led-core" cx="210" cy="263" rx="112" ry="84" fill="#fff8d7" opacity=".10"/>
+                    <path d="M128 112 Q164 77 209 78" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".46"/>
+                    <g class="duck-cap" transform="rotate(-6 210 80) translate(21 14) scale(.9)">
+                        <path d="M146 88 L146 112 Q210 158 274 112 L274 88Z" fill="url(#duckCap)"/>
+                        <path d="M146 106 Q210 152 274 106" fill="none" stroke="url(#duckGold)" stroke-width="9" stroke-linecap="round"/>
+                        <path d="M56 66 L212 108 L364 66 L364 76 L212 120 L56 76Z" fill="#1c1310"/>
+                        <path d="M56 66 L212 22 L364 66 L212 108Z" fill="url(#duckCap)" stroke="#7a625a" stroke-width="2.5" stroke-linejoin="round"/>
+                        <path d="M92 64 L212 32" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".18"/>
+                        <path d="M212 65 Q290 58 342 74" fill="none" stroke="url(#duckGold)" stroke-width="4" stroke-linecap="round"/>
+                        <circle cx="212" cy="65" r="7" fill="url(#duckGold)"/>
+                        <g class="duck-tassel">
+                            <path d="M342 74 L342 112" stroke="#f0b034" stroke-width="3.5" stroke-linecap="round"/>
+                            <path d="M333 108 Q342 100 351 108 L355 146 Q342 154 329 146Z" fill="url(#duckGold)"/>
+                            <path d="M336 114 L335 146 M342 112 L342 150 M348 114 L349 146" stroke="#d9871a" stroke-width="1.6" opacity=".6"/>
+                            <circle cx="342" cy="106" r="5" fill="#f6b93b"/>
+                        </g>
+                    </g>
+                </g>
+                <g class="lamp-led"><circle cx="210" cy="263" r="108" fill="#fff2a8" opacity=".16" filter="url(#duckSoftGlow)"/><circle cx="210" cy="263" r="48" fill="#fff9d8" opacity=".32"/></g>
+                <g fill="#ffe6a6" opacity=".9"><path class="duck-twinkle" d="M40 190 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z"/><path class="duck-twinkle t2" d="M384 240 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z"/></g>
+                <g transform="translate(0 78)" fill="none" stroke="#ffe6a6" stroke-width="5" stroke-linecap="round" opacity=".9"><path d="M67 105 q-12 -18 0 -30 M80 92 q-4 -18 10 -27 M341 103 q12 -18 0 -30 M354 92 q4 -18 -10 -27"/></g>
+            </svg>
+            </button>
+            <div class="lamp-caption" id="lampCaption"><span>✦</span> Tap your little duck lamp to turn on the light <span>✦</span></div>
+        </div>
+    </div>
+    <div class="auth-card hidden" id="authCard">
+        <div class="logo auth-logo"><span class="logo-mark">E</span><span class="logo-text">Edu<span>Match</span></span></div>
+        <h3 id="authTitle">Welcome back</h3>
+        <p class="modal-location">Log in or create an account to use EduMatch.</p>
+        <div class="auth-tabs" role="tablist" data-mode="login">
+            <span class="auth-pill" aria-hidden="true"></span>
+            <button type="button" id="tabLogin" class="active" role="tab" aria-selected="true">Log in</button>
+            <button type="button" id="tabSignup" role="tab" aria-selected="false">Sign up</button>
+        </div>
+        <form id="authForm">
+            <div class="form-group"><label for="authUser">Username</label><input type="text" id="authUser" autocomplete="username" required></div>
+            <div class="form-group" style="margin-top:14px"><label for="authPass">Password</label><input type="password" id="authPass" autocomplete="current-password" required></div>
+            <label class="terms-row hidden" id="authTermsRow"><input type="checkbox" id="authTerms"> I have read and agree to the <a href="#" data-open-terms>Terms and Conditions</a></label>
+            <p class="auth-error" id="authError" role="alert"></p>
+            <button type="submit" class="primary-button" id="authSubmit">Log in</button>
+        </form>
+        <p class="form-note">Accounts are saved only in this browser. Not a secure login.</p>
+    </div>
+</div>
+
+<!-- TERMS MODAL -->
+<div class="modal hidden" id="termsModal">
+    <div class="modal-overlay" id="termsOverlay"></div>
+    <div class="modal-content">
+        <button type="button" class="modal-close" id="closeTermsModal" aria-label="Close">×</button>
+        <div class="eyebrow">TERMS AND CONDITIONS</div>
+        <h3>Using EduMatch</h3>
+        <div class="modal-section"><h4>1. Purpose</h4><p>EduMatch is a school research prototype that helps Grade 12 students explore colleges and scholarships. It is a decision-support tool only.</p></div>
+        <div class="modal-section"><h4>2. No guarantees</h4><p>Recommendations do not guarantee admission, scholarship approval, or acceptance by any institution. Final decisions belong to the schools and scholarship providers.</p></div>
+        <div class="modal-section"><h4>3. Accuracy of information</h4><p>School and scholarship details may change. Always confirm requirements, fees and deadlines with the official source before applying.</p></div>
+        <div class="modal-section"><h4>4. Your data</h4><p>Your profile, account and exam scores are stored only in your own browser. Do not enter sensitive personal information. Clearing your browser data removes them.</p></div>
+        <div class="modal-section"><h4>5. Accounts</h4><p>Login in this prototype is for personalizing practice features and is not a secure authentication system. Use a password you do not use anywhere else.</p></div>
+        <div class="modal-section"><h4>6. Practice materials</h4><p>Mock exams and reviewers are general study aids and are not official exam content.</p></div>
+        <div class="modal-section"><h4>7. Not affiliated</h4><p>EduMatch is not affiliated with the listed schools, CHED, MBHTE or any scholarship provider.</p></div>
+    </div>
+</div>
+
+
+<nav class="fm-tabbar" id="fmTabbar" aria-label="Main">
+    <a href="#home" class="active"><svg class="gi" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#mock-exams"><svg class="gi" aria-hidden="true"><use href="#i-note"/></svg><span>Exams</span></a>
+    <a href="#reviewers"><svg class="gi" aria-hidden="true"><use href="#i-books"/></svg><span>Reviewers</span></a>
+    <a href="#profile"><svg class="gi" aria-hidden="true"><use href="#i-user"/></svg><span>Profile</span></a>
+</nav>
+<script src="script.js?v=12"></script>
+<script src="exam-data.js?v=12"></script>
+<script src="extras.js?v=12"></script>
+</body>
+</html>
